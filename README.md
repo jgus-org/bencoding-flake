@@ -32,7 +32,7 @@ Following `nixpkgs` is what makes the package usable next to other python code: 
 
 ## What you get
 
-**The version upstream releases, unpatched.** The pin tracks PyPI and the recipe applies no patches. 0.2.6, released 2016-12-02, is the newest release on PyPI.
+**The version upstream releases, unpatched.** The pin tracks PyPI and the recipe applies no patches.
 
 **The fleet's default build, which this source needs exactly.** The sdist predates `pyproject.toml` — it is a `setup.py` for setuptools — and current nixpkgs builds that through the pyproject machinery with setuptools as the only build-system entry, which is the recipe default; nothing here restates it.
 
