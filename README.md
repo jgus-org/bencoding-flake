@@ -20,6 +20,5 @@ pkgs = import nixpkgs {
 python = pkgs.python3.withPackages (ps: [ ps.bencoding ]);
 ```
 
-The package is available on `x86_64-linux`, `aarch64-linux`, and `aarch64-darwin`.
 
 See [LICENSE.md](LICENSE.md) for licensing and copyright, and [NOTICE.md](NOTICE.md) for the terms of upstream and distributed artifacts.
